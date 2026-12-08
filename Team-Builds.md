@@ -66,7 +66,7 @@ Being developed around breath offense and debuff/status support rather than as a
 
 ---
 
-## Phoenix - S Size $\color{red}{\text{Currently Inactive}}$
+## Phoenix - S Size ($\color{red}{\text{Currently Inactive}}$)
 
 **Accessory:** TBD
 
