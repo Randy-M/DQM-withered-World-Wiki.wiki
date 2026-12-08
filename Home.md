@@ -1,8 +1,8 @@
 # Dragon Quest Monsters: The Withered World Wiki
 
-Welcome to the **DQM: The Withered World Wiki**, a personal research and reference project for documenting unclear game mechanics, highlighting special combos of talents/traits that have worked well, and experimenting with AI/Talent/Personality combos to find ways to steer game AI to perform specific roles more reliably. 
+Welcome to the **DQM: The Withered World Wiki**, a personal research and reference project focused on documenting unclear game mechanics, highlighting useful interactions between talents and traits, and experimenting with AI, Tactics, Talents, and Personalities to find ways to make the game's AI perform specific roles more reliably.
 
-If you're looking for general-use DB, head over to MeowDB for a great resource for basic information, synthesis chains, etc
+If you're looking for general purpose database, head over to MeowDB for a great resource for basic information, synthesis chains, etc
 https://meowdb.com/db/dragon-quest-monsters-withered-world
 
 > **Work in Progress**
@@ -90,10 +90,10 @@ See [[Testing Methodology]] for more information.
 
 Some areas of particular interest include:
 
-- Skillpoint gain levels
+- Talent point gain levels
 - Status effect and debuff success rates
 - Multi-hit ability behavior
-- AI & Tactics priority testing
+- AI, Tactics, and Personality interactions
 - S-size versus L-size trait combinations
 - Talent and ability interactions
 
@@ -105,6 +105,8 @@ See [[Open Questions]] for mechanics that still need additional testing.
 
 Corrections, additional test results, and independent verification are welcome.
 
+Conflicting results are useful. If a test produces results that disagree with an existing conclusion, document the new results and note the original data needs additional review
+
 When contributing experimental results:
 
 - Describe what was being tested.
@@ -113,4 +115,4 @@ When contributing experimental results:
 - Record the number of trials where appropriate.
 - Preserve raw results when possible.
 - Separate observations from conclusions.
-- Conflicting results are useful. If a test produces results that disagree with an existing conclusion, document the new results and note the original data needs additional review
+- Include game version/update information
