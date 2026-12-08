@@ -8,123 +8,77 @@ Builds here are intended as starting points rather than rigid requirements. Equi
 
 # Current Team Build
 
-This is the current team being used for endgame testing and optimization.
+The current team being used for endgame testing and optimization.
 
-The overall goal is to combine strong physical damage, spell damage, healing, buffs/debuffs, and breath/status pressure while giving each monster a clearly defined role.
+---
 
-## Gize the Red
+## Gize the Red - L Size
 
-**Role:** Primary Physical Attacker
+**Accessory:** TBD
 
-### Talents
+**Traits:**  
+Trait 1 • Trait 2 • Trait 3
 
+**Talents:**
 - Hairsplitter
 - Duelist
 - Attack Booster
 
-### Build Goals
-
-Gize is intended to function as the team's primary physical damage dealer.
-
-The build prioritizes:
-
-- High physical damage
-- Strong Attack
-- Access to multiple damage options
-- Capitalizing on buffs and enemy Defense reduction
-
-### Current Issues Being Investigated
-
-- Agility in battles against other tamers
-- Survivability before Gize gets an opportunity to act
-- Defensive talent/accessory options that do not sacrifice too much offensive potential
+**Notes:**  
+Currently evaluating options to improve Agility and survivability without significantly sacrificing physical damage. Defensive Talent or accessory changes may be considered if they help Gize reliably act before being defeated.
 
 ---
 
-## Gem Slime
+## Gem Slime - S Size
 
-**Role:** Primary Healer / Support / Debuffer
+**Accessory:** Life/Mana Hybrid
 
-### Talents
+**Accessory Traits:** Castcutter • Auto-Cadabra
 
+**Traits:**  
+Trait 1 • Trait 2 • Trait 3
+
+**Talents:**
 - Supreme Healer
 - Sage
 - HP Booster IV
 
-### Build Goals
-
-Gem Slime provides the team's primary healing while also having access to buffs and debuffs when healing is not required.
-
-The build emphasizes:
-
-- Healing
-- Survivability
-- Buff/debuff utility
-- MP management
-- High Wisdom
-
-### Equipment Considerations
-
-The current accessory setup is focused on a **Life/Mana hybrid** approach with:
-
-- Castcutter
-- Auto-Cadabra
-
-### Current Issues Being Investigated
-
-- MP consumption during extended encounters
-- AI prioritization of healing versus support abilities
-- Tactics and Personality combinations that improve role consistency
+**Notes:**  
+MP consumption and AI behavior remain the primary considerations. Sage provides useful support/debuff options, while HP Booster IV helps compensate for Gem Slime's survivability. Potential changes should preserve its ability to function as the team's primary healer.
 
 ---
 
-## Metal King Slime
+## Metal King Slime - S Size
 
-**Role:** Breath Offense / Debuff / Secondary Support
+**Accessory:** TBD
 
-### Build Goals
+**Traits:**  
+Trait 1 • Trait 2 • Trait 3
 
-Metal King Slime is being developed as a hybrid unit rather than a traditional dedicated tank or healer.
+**Talents:**
+- TBD
+- TBD
+- TBD
 
-The intended role combines:
-
-- Breath offense
-- Debuffs and status effects
-- Secondary offensive pressure
-- High survivability
-
-Particular attention is being given to interactions between the monster's natural traits and talents that provide additional breath or debuff options.
-
-### Current Research
-
-- Ideal third Talent
-- Ward and combination Ward options
-- Status/debuff effectiveness
-- Breath ability selection
-- AI ability priorities
+**Notes:**  
+Being developed around breath offense and debuff/status support rather than as a conventional Metal Slime tank. Talent selection is still being evaluated, particularly options that complement its natural status/debuff traits while providing useful offensive coverage.
 
 ---
 
-## Phoenix
+## Phoenix - S Size $\color{red}{\text{Currently Inactive}}$
 
-**Role:** Offensive Spellcaster
+**Accessory:** TBD
 
-### Talents
+**Traits:**  
+Trait 1 • Trait 2 • Trait 3
 
+**Talents:**
 - Mystic
 - Sizz Virtuoso
 - Wisdom Booster IV
 
-### Build Goals
-
-Phoenix serves as the team's primary offensive spellcaster.
-
-The build emphasizes:
-
-- High Wisdom
-- Spell damage
-- Sizz specialization
-- Reliable offensive pressure
+**Notes:**  
+Current setup focuses on offensive spellcasting. Talent changes may be considered if another combination provides better elemental coverage, Wisdom scaling, or MP efficiency without significantly reducing spell damage.
 
 ---
 
