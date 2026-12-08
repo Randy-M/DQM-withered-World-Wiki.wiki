@@ -8,16 +8,17 @@ Builds here are intended as starting points rather than rigid requirements. Equi
 
 # Current Team Build
 
-The current team being used for endgame testing and optimization.
+The current team being used. This is work-in-progress and changing frequently as I test out talent configurations and AI. 
 
 ---
 
 ## Gize the Red - L Size
 
-**Accessory:** TBD
+**Accessory:** ATK/DEF Hybrid
+**Accessory Traits:** Auto-Restora • TBD
 
 **Traits:**  
-Trait 1 • Trait 2 • Trait 3
+Hit Squad x6 • Tactical Titan • Adrenaline Rush • Ultra Crafty Frizzer • Critical Triumph • Benefaction
 
 **Talents:**
 - Hairsplitter
@@ -31,8 +32,7 @@ Currently evaluating options to improve Agility and survivability without signif
 
 ## Gem Slime - S Size
 
-**Accessory:** Life/Mana Hybrid
-
+**Accessory:** HP/MP Hybrid
 **Accessory Traits:** Castcutter • Auto-Cadabra
 
 **Traits:**  
@@ -50,7 +50,8 @@ MP consumption and AI behavior remain the primary considerations. Sage provides 
 
 ## Metal King Slime - S Size
 
-**Accessory:** TBD
+**Accessory:** MP/HP Hybrid
+**Accessory Traits:** Castcutter • Auto-Cadabra
 
 **Traits:**  
 Trait 1 • Trait 2 • Trait 3
@@ -74,8 +75,8 @@ Trait 1 • Trait 2 • Trait 3
 
 **Talents:**
 - Mystic
-- Sizz Virtuoso
-- Wisdom Booster IV
+- The Dragonlord
+- Cyclone Shield
 
 **Notes:**  
 Current setup focuses on offensive spellcasting. Talent changes may be considered if another combination provides better elemental coverage, Wisdom scaling, or MP efficiency without significantly reducing spell damage.
