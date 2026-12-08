@@ -1,10 +1,6 @@
-### This page is under active construction
+# This page is under active construction
 
----
-
-### Effect and Rate testing
-
----
+# Effect and Rate testing
 
 ### Auto-Cadabra MP Restoration
 
