@@ -1,8 +1,9 @@
 # Dragon Quest Monsters: The Withered World Wiki
 
-Welcome to the **DQM: The Withered World Wiki**, a community research and reference project for documenting game mechanics, monster data, synthesis, talents, builds, and experimental results.
+Welcome to the **DQM: The Withered World Wiki**, a personal research and reference project for documenting unclear game mechanics, highlighting special combos of talents/traits that have worked well, and experimenting with AI/Talent/Personality combos to find ways to steer game AI to perform specific roles more reliably. 
 
-A major goal of this wiki is to investigate mechanics that are unclear, incomplete, or difficult to verify through existing resources. Where possible, conclusions are supported by reproducible in-game testing.
+If you're looking for general-use DB, head over to MeowDB for a great resource for basic information, synthesis chains, etc
+https://meowdb.com/db/dragon-quest-monsters-withered-world
 
 > **Work in Progress**
 >
@@ -12,38 +13,17 @@ A major goal of this wiki is to investigate mechanics that are unclear, incomple
 
 ## Game Mechanics
 
-- [[Synthesis Mechanics]]
-- [[Monster Size]]
-- [[Stats and Growth]]
-- [[Talents and Skill Points]]
 - [[AI, Tactics, and Personalities]]
-- [[Accessories and Seeds]]
-
-## Combat Mechanics
-
-- [[Physical Damage]]
-- [[Spell Damage]]
-- [[Breath Attacks]]
 - [[Status Effects and Debuffs]]
 - [[Multi-Hit Mechanics]]
-- [[Elemental Resistances]]
+- [[Trait and Talent Interactions]]
+- [[Talent Points]]
 
 ## Monsters and Builds
 
-- [[Monster Database]]
-- [[Monster Traits]]
-- [[Synthesis Recipes]]
-- [[Talent Builds]]
 - [[Team Builds]]
-- [[S-Size and L-Size Candidates]]
-
-## Talents
-
-- [[Talent Database]]
-- [[Talent Combinations]]
-- [[Ward Talents]]
-- [[Joint Battle Talents]]
-- [[Talent Inheritance]]
+- [[Synergistic Talent Builds]]
+- [[Max/Min Seed Candidates]]
 
 ## Research and Testing
 
@@ -110,15 +90,10 @@ See [[Testing Methodology]] for more information.
 
 Some areas of particular interest include:
 
-- Synthesis stat inheritance
-- Monster size inheritance and manipulation
-- Effects of the synthesis `+` value
-- Talent and skill point inheritance
-- Breath damage scaling
+- Skillpoint gain levels
 - Status effect and debuff success rates
 - Multi-hit ability behavior
-- AI healing and support priorities
-- Monster personality and tactics interactions
+- AI & Tactics priority testing
 - S-size versus L-size trait combinations
 - Talent and ability interactions
 
@@ -128,4 +103,14 @@ See [[Open Questions]] for mechanics that still need additional testing.
 
 # Contributing
 
-Corrections, additional test results, and
+Corrections, additional test results, and independent verification are welcome.
+
+When contributing experimental results:
+
+- Describe what was being tested.
+- Record the relevant monsters, stats, traits, talents, and equipment.
+- Describe the test conditions.
+- Record the number of trials where appropriate.
+- Preserve raw results when possible.
+- Separate observations from conclusions.
+- Conflicting results are useful. If a test produces results that disagree with an existing conclusion, document the new results and note the original data needs additional review
