@@ -14,7 +14,7 @@ https://meowdb.com/db/dragon-quest-monsters-withered-world
 ## Game Mechanics
 
 - [[AI, Tactics, and Personalities]]
-- [[Status Effects and Debuffs]]
+- [[Secondary Effects, Rates, and Debuffs]]
 - [[Multi-Hit Mechanics]]
 - [[Trait and Talent Interactions]]
 - [[Talent Points]]
