@@ -36,7 +36,7 @@ Currently evaluating options to improve Agility and survivability without signif
 **Accessory Traits:** Castcutter • Auto-Cadabra
 
 **Traits:**  
-Trait 1 • Trait 2 • Trait 3
+Metal Skin • Glowing Skin • Close Scraper
 
 **Talents:**
 - Supreme Healer
