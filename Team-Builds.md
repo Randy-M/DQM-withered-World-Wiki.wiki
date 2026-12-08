@@ -54,12 +54,12 @@ MP consumption and AI behavior remain the primary considerations. Sage provides 
 **Accessory Traits:** Castcutter • Auto-Cadabra
 
 **Traits:**  
-Trait 1 • Trait 2 • Trait 3
+Metal Skin • Ultra Crafty Spellbinder • Ultra Crafty Debilitator
 
 **Talents:**
-- TBD
-- TBD
-- TBD
+- Blowhard
+- Baramos
+- HP Booster IV
 
 **Notes:**  
 Being developed around breath offense and debuff/status support rather than as a conventional Metal Slime tank. Talent selection is still being evaluated, particularly options that complement its natural status/debuff traits while providing useful offensive coverage.
