@@ -153,93 +153,57 @@ The eight-monster party should collectively provide:
 
 # High-Potential Monster Builds
 
-This section highlights individual monsters with combinations of **stats and natural traits that create particularly strong opportunities when paired with the right Talents**.
+This section highlights monsters whose natural stats and traits create particularly strong or unusual opportunities when paired with specific Talents.
 
-These are not necessarily the strongest monsters in isolation. The focus is on monsters whose natural characteristics provide unusually effective synergy with particular builds.
+These are not intended to represent a traditional tier list. The focus is on monsters with stats, traits, or size characteristics that can be exploited through particularly synergistic Talent combinations.
 
 ---
 
 ## Offensive Casters
 
-Potential candidates should generally have:
-
-- High Wisdom
-- Sufficient Agility to act reliably
-- Traits that improve spell damage, elemental damage, MP efficiency, or casting
-- Natural traits that complement rather than duplicate the desired Talent build
-
-### Candidates
-
-| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role |
-|---|---|---|---|---|---|
-| TBD | S/L | TBD | TBD | TBD | TBD |
+| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role | Reasons |
+|---|---|---|---|---|---|---|
+| Gem Slime | S | Metal Skin <br> Glowing Skin <br> Close Scraper | Wisdom <br> Agility <br> Defense | TBD | Fast Offensive Caster / Hybrid | • Exceptional Wisdom and Agility<br> • Metal Skin provides substantial durability<br> • High MP, but MP management is important |
 
 ---
 
 ## Physical Attackers
 
-Potential candidates should generally have:
-
-- High Attack
-- Sufficient Agility or durability to act reliably
-- Traits that improve physical attacks, critical hits, multiple attacks, or damage
-- Talent options that complement their natural traits
-
-### Candidates
-
-| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role |
-|---|---|---|---|---|---|
-| TBD | S/L | TBD | TBD | TBD | TBD |
+| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role | Reasons |
+|---|---|---|---|---|---|---|
+| TBD | S/L | TBD | TBD | TBD | TBD | • TBD |
 
 ---
 
 ## Breath Attackers
 
-Potential candidates should generally have:
-
-- Traits that directly improve breath attacks
-- Useful elemental or status breath options
-- Sufficient MP and durability for sustained use
-- Talents that provide complementary breath elements, status effects, or utility
-
-### Candidates
-
-| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role |
-|---|---|---|---|---|---|
-| TBD | S/L | TBD | TBD | TBD | TBD |
+| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role | Reasons |
+|---|---|---|---|---|---|---|
+| TBD | S/L | TBD | TBD | TBD | TBD | • TBD |
 
 ---
 
 ## Healers and Support
 
-Potential candidates should generally have:
-
-- High Wisdom and/or strong durability
-- Traits that improve healing, MP management, support abilities, or survivability
-- AI behavior capable of reliably performing the intended role
-
-### Candidates
-
-| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role |
-|---|---|---|---|---|---|
-| TBD | S/L | TBD | TBD | TBD | TBD |
+| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role | Reasons |
+|---|---|---|---|---|---|---|
+| Gem Slime | S | Metal Skin <br> Glowing Skin <br> Close Scraper | Wisdom <br> Agility <br> Defense | Supreme Healer <br> Sage <br> HP Booster IV | Healer / Support / Debuffer | • High Wisdom and Agility suit healing and support<br>• Metal Skin provides substantial durability<br>• Sage provides useful actions when healing is unnecessary |
 
 ---
 
 ## Debuff and Status Specialists
 
-Potential candidates should generally have:
+| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role | Reasons |
+|---|---|---|---|---|---|---|
+| TBD | S/L | TBD | TBD | TBD | TBD | • TBD |
 
-- Traits that increase status or debuff effectiveness
-- Sufficient Agility to apply effects before allies act
-- Multiple useful debuff/status options
-- Talents capable of exploiting the monster's natural traits
+---
 
-### Candidates
+## Hybrid / Unusual Builds
 
-| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role |
-|---|---|---|---|---|---|
-| TBD | S/L | TBD | TBD | TBD | TBD |
+| Monster | Size | Key Traits | Stat Strengths | Suggested Talents | Potential Role | Reasons |
+|---|---|---|---|---|---|---|
+| TBD | S/L | TBD | TBD | TBD | TBD | • TBD |
 
 ---
 
