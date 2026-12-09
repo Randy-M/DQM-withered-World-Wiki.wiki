@@ -2,17 +2,19 @@
 
 # Effect and Rate testing
 
-### Auto-Cadabra MP Restoration
+### ## Auto-Cadabra MP Restoration
 
-**Status:** 🔬 Observed  
-**Current hypothesis:** Auto-Cadabra restores approximately 10% of maximum MP after each action.
+The current data supports the following:
+> Auto-Cadabra restores approximately 9.5% of maximum MP after each action, with a small amount of random variation.
 
-| Maximum MP | Level | Trials | Observed Restoration | Average |
-|---:|---:|---:|---:|---:|
-| 227 | 10 | 4 | 21–22 | 21.25 |
-| 230 | 11 | 4 | 21–23 | 21.75 |
-| 324 | 42 | 8 | 30–32 | 30.875 |
+| Maximum MP | Level | Trials | Restored Range | Average Restored | Average of Maximum MP |
+|---:|---:|---:|---:|---:|---:|
+| 227 | 10 | 4 | 21–22 | 21.25 | 9.36% |
+| 230 | 11 | 4 | 21–23 | 21.75 | 9.46% |
+| 281 | 1 | 4 | 26–27 | 26.50 | 9.43% |
+| 324 | 42 | 8 | 30–32 | 30.88 | 9.53% |
+| 434 | 51 | 4 | 39–43 | 41.50 | 9.56% |
+| 439 | 52 | 5 | 40–44 | 41.60 | 9.48% |
+| 525 | 1 | 7 | 48–52 | 50.43 | 9.61% |
 
-One additional trial at 230 maximum MP restored only 13 MP because the monster reached full MP. This result was excluded from the average because the full attempted restoration could not be observed.
-
-The current data strongly suggests that restoration scales with maximum MP rather than monster level, current MP, or spent MP. Additional tests at higher maximum MP are needed to determine the exact percentage, random range, and rounding behavior.
+One additional trial at 230 maximum MP restored only 13 MP because the monster reached full MP. That result is excluded because the auto-cadabra trait does not restore over max MP
