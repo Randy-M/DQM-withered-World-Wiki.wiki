@@ -2,7 +2,7 @@
 
 # Effect and Rate testing
 
-### ## Auto-Cadabra MP Restoration
+### Auto-Cadabra MP Restoration
 
 The current data supports the following:
 > Auto-Cadabra restores approximately 9.5% of maximum MP after each action, with a small amount of random variation.
